@@ -41,4 +41,4 @@ yarn-error.log*
 next-env.d.ts
 
 # local queries for codegen
-./app/queries
+/app/queries

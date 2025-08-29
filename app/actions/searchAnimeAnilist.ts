@@ -8,8 +8,8 @@ import { createAnilistClient } from "@/lib/anilist/client";
 
 export const searchAnimeAction = async (
   searchTerm: string,
-  //   page: number,
-  //   perPage: number,
+  page: number = 1,
+  perPage: number = 20,
 ) => {
   try {
     const client = createAnilistClient();
@@ -17,8 +17,8 @@ export const searchAnimeAction = async (
     // prepare variables for query
     const variables: SearchAnimeQueryVariables = {
       search: searchTerm,
-      page: 1,
-      perPage: 10,
+      page,
+      perPage,
     };
 
     // execute query
